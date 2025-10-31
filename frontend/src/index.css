@@ -1,0 +1,344 @@
+/* src/index.css - UPDATED FOR UNIQUE LOOK */
+
+:root {
+  --color-primary: #5d4037;
+  /* Deep Brown/Maroon for headers/buttons */
+  --color-accent: #6c8a75;
+  /* Subtle Green accent (from spa/pool images) */
+  --color-text: #333;
+  --color-bg-light: #f9f9f9;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg-light);
+  color: var(--color-text);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  /* Remove top margin here, handled by hero/header */
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  /* Use a sophisticated shadow for elevation */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.auth-form input,
+.auth-form select,
+.auth-form button,
+.search-form input,
+.search-form button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* Style buttons with the unique color */
+.auth-form button,
+.search-form button {
+  background-color: var(--color-primary);
+  color: white;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.auth-form button:hover,
+.search-form button:hover {
+  background-color: #4e342e;
+  /* Darker primary on hover */
+}
+
+/* Enhanced Hotel Card Look */
+.hotel-card {
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  background: white;
+  /* Lift cards off the page */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.hotel-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.message {
+  padding: 10px;
+  background: #e0f7e0;
+  color: #1e8449;
+  border-radius: 4px;
+}
+
+.error {
+  padding: 10px;
+  background: #fbe0e0;
+  color: #e74c3c;
+  border-radius: 4px;
+}
+
+/* NAVBAR with unique color */
+.navbar {
+  background: var(--color-primary);
+  padding: 15px 30px;
+  color: white;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: var(--color-accent);
+}
+
+/* New: Hero Section Styling */
+.hero-section {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 40px;
+  z-index: 1;
+  min-height: 80vh;
+  /* Ensure the hero covers a good portion of the screen */
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  /* Dark overlay for text readability */
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 800px;
+  margin: 0 auto;
+  /* Added flex properties to enable vertical centering of the form */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  /* Important for centering the form */
+}
+
+.hero-content h1 {
+  font-size: 3.5em;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.3em;
+  margin-bottom: 250px;
+  font-weight: 300;
+}
+
+/* Search Form within the Hero - ADJUSTED FOR COMPACTNESS */
+.search-form {
+  background-color: rgba(93, 64, 55, 0.8);
+  /* Use primary color with transparency for the dark card */
+  padding: 20px 30px;
+  /* Reduced vertical padding */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 500px;
+  margin-top: 20px;
+  /* Separator from the text above, if text is used */
+  display: flex;
+  /* Make input and button sit side-by-side */
+  gap: 10px;
+  align-items: center;
+}
+
+.search-form input {
+  /* Override global margin for compact layout */
+  margin-bottom: 0;
+  flex-grow: 1;
+  border: 1px solid #e0e0e0;
+  padding: 10px 12px;
+}
+
+.search-form button {
+  /* Override global width and margin */
+  width: auto;
+  margin-bottom: 0;
+  padding: 10px 20px;
+  /* Ensure the button color stands out on the dark card */
+  background-color: var(--color-accent);
+}
+
+.search-form button:hover {
+  background-color: #5b7566;
+  /* Darker accent on hover */
+}
+
+/* --- Admin Dashboard Styling --- */
+.dashboard-wrapper {
+  background-color: #f9f9f9;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.dashboard-card {
+  background: #fff;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #444;
+}
+
+.dashboard-btn {
+  background-color: #4f46e5;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dashboard-btn:hover {
+  background-color: #4338ca;
+}
+
+/* Hotel Cards */
+.hotel-list {
+  margin-top: 30px;
+}
+
+.hotel-card {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+  transition: background-color 0.2s;
+}
+
+.hotel-card:hover {
+  background-color: #fafafa;
+}
+
+.hotel-card b {
+  font-size: 17px;
+  color: #1e1e1e;
+}
+
+.hotel-card p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Bookings Section */
+.bookings-section {
+  margin-top: 40px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.bookings-section h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.booking-card {
+  background: #f9f9ff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.booking-card:hover {
+  background: #eef;
+}
+
+.booking-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+.booking-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
